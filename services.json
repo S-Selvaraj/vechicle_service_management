@@ -1,0 +1,135 @@
+[
+  {
+    "serviceId": "S001",
+    "vehicleId": "V001",
+    "serviceType": "Oil Change",
+    "serviceDate": "2025-07-10",
+    "mechanic": "Mike",
+    "status": "Completed",
+    "cost": 50.0,
+    "partsUsed": [
+      "Oil Filter",
+      "Engine Oil"
+    ],
+    "nextServiceDue": "2025-10-10",
+    "remarks": "Changed oil"
+  },
+  {
+    "serviceId": "S002",
+    "vehicleId": "V002",
+    "serviceType": "Brake Inspection",
+    "serviceDate": "2025-07-11",
+    "mechanic": "Laura",
+    "status": "In Progress",
+    "cost": 0.0,
+    "partsUsed": [],
+    "nextServiceDue": "2025-10-11",
+    "remarks": "Inspection pending"
+  },
+  {
+    "serviceId": "S003",
+    "vehicleId": "V003",
+    "serviceType": "Battery Check",
+    "serviceDate": "2025-07-12",
+    "mechanic": "James",
+    "status": "Completed",
+    "cost": 30.0,
+    "partsUsed": [
+      "Battery"
+    ],
+    "nextServiceDue": "2025-10-12",
+    "remarks": "Battery replaced"
+  },
+  {
+    "serviceId": "S004",
+    "vehicleId": "V004",
+    "serviceType": "Tire Rotation",
+    "serviceDate": "2025-07-13",
+    "mechanic": "Amy",
+    "status": "Completed",
+    "cost": 20.0,
+    "partsUsed": [],
+    "nextServiceDue": "2025-10-13",
+    "remarks": "All tires rotated"
+  },
+  {
+    "serviceId": "S005",
+    "vehicleId": "V005",
+    "serviceType": "Engine Tune-up",
+    "serviceDate": "2025-07-14",
+    "mechanic": "Raj",
+    "status": "Pending",
+    "cost": 100.0,
+    "partsUsed": [
+      "Spark Plugs"
+    ],
+    "nextServiceDue": "2025-10-14",
+    "remarks": "Scheduled for tomorrow"
+  },
+  {
+    "serviceId": "S006",
+    "vehicleId": "V006",
+    "serviceType": "AC Repair",
+    "serviceDate": "2025-07-15",
+    "mechanic": "Nina",
+    "status": "Completed",
+    "cost": 200.0,
+    "partsUsed": [
+      "AC Compressor"
+    ],
+    "nextServiceDue": "2025-10-15",
+    "remarks": "Replaced compressor"
+  },
+  {
+    "serviceId": "S007",
+    "vehicleId": "V007",
+    "serviceType": "Transmission Check",
+    "serviceDate": "2025-07-16",
+    "mechanic": "Tom",
+    "status": "In Progress",
+    "cost": 75.0,
+    "partsUsed": [],
+    "nextServiceDue": "2025-10-16",
+    "remarks": "Diagnostic in progress"
+  },
+  {
+    "serviceId": "S008",
+    "vehicleId": "V008",
+    "serviceType": "Wheel Alignment",
+    "serviceDate": "2025-07-17",
+    "mechanic": "Zoe",
+    "status": "Completed",
+    "cost": 45.0,
+    "partsUsed": [],
+    "nextServiceDue": "2025-10-17",
+    "remarks": "Alignment fixed"
+  },
+  {
+    "serviceId": "S009",
+    "vehicleId": "V009",
+    "serviceType": "Coolant Flush",
+    "serviceDate": "2025-07-18",
+    "mechanic": "Ivan",
+    "status": "Completed",
+    "cost": 60.0,
+    "partsUsed": [
+      "Coolant"
+    ],
+    "nextServiceDue": "2025-10-18",
+    "remarks": "Flushed and refilled"
+  },
+  {
+    "serviceId": "S0010",
+    "vehicleId": "V0010",
+    "serviceType": "Brake Pad Replacement",
+    "serviceDate": "2025-07-19",
+    "mechanic": "Laura",
+    "status": "Completed",
+    "cost": 120.0,
+    "partsUsed": [
+      "Brake Pads"
+    ],
+    "nextServiceDue": "2025-10-19",
+    "remarks": "Replaced front pads"
+  }
+]

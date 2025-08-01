@@ -1,0 +1,122 @@
+[
+  {
+    "appointmentId": "A001",
+    "vehicleId": "V001",
+    "ownerName": "John Doe",
+    "serviceType": "Oil Change",
+    "appointmentDate": "2025-07-10",
+    "appointmentTime": "9:00 AM",
+    "status": "Completed",
+    "mechanic": "Mike",
+    "createdOn": "2025-06-20",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A002",
+    "vehicleId": "V002",
+    "ownerName": "Jane Smith",
+    "serviceType": "Brake Inspection",
+    "appointmentDate": "2025-07-11",
+    "appointmentTime": "10:00 AM",
+    "status": "In Progress",
+    "mechanic": "Laura",
+    "createdOn": "2025-06-21",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A003",
+    "vehicleId": "V003",
+    "ownerName": "Robert Miles",
+    "serviceType": "Battery Check",
+    "appointmentDate": "2025-07-12",
+    "appointmentTime": "11:00 AM",
+    "status": "Completed",
+    "mechanic": "James",
+    "createdOn": "2025-06-22",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A004",
+    "vehicleId": "V004",
+    "ownerName": "Lisa Wong",
+    "serviceType": "Tire Rotation",
+    "appointmentDate": "2025-07-13",
+    "appointmentTime": "12:00 AM",
+    "status": "Completed",
+    "mechanic": "Amy",
+    "createdOn": "2025-06-23",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A005",
+    "vehicleId": "V005",
+    "ownerName": "Tim Cook",
+    "serviceType": "Engine Tune-up",
+    "appointmentDate": "2025-07-14",
+    "appointmentTime": "13:00 AM",
+    "status": "Pending",
+    "mechanic": "Raj",
+    "createdOn": "2025-06-24",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A006",
+    "vehicleId": "V006",
+    "ownerName": "Ella Green",
+    "serviceType": "AC Repair",
+    "appointmentDate": "2025-07-15",
+    "appointmentTime": "14:00 AM",
+    "status": "Completed",
+    "mechanic": "Nina",
+    "createdOn": "2025-06-25",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A007",
+    "vehicleId": "V007",
+    "ownerName": "Mark Brown",
+    "serviceType": "Transmission Check",
+    "appointmentDate": "2025-07-16",
+    "appointmentTime": "15:00 AM",
+    "status": "In Progress",
+    "mechanic": "Tom",
+    "createdOn": "2025-06-26",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A008",
+    "vehicleId": "V008",
+    "ownerName": "Anna Blue",
+    "serviceType": "Wheel Alignment",
+    "appointmentDate": "2025-07-17",
+    "appointmentTime": "16:00 AM",
+    "status": "Completed",
+    "mechanic": "Zoe",
+    "createdOn": "2025-06-27",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A009",
+    "vehicleId": "V009",
+    "ownerName": "Chris Ray",
+    "serviceType": "Coolant Flush",
+    "appointmentDate": "2025-07-18",
+    "appointmentTime": "9:00 AM",
+    "status": "Completed",
+    "mechanic": "Ivan",
+    "createdOn": "2025-06-28",
+    "notes": "Follow-up service"
+  },
+  {
+    "appointmentId": "A0010",
+    "vehicleId": "V0010",
+    "ownerName": "Olivia Stone",
+    "serviceType": "Brake Pad Replacement",
+    "appointmentDate": "2025-07-19",
+    "appointmentTime": "10:00 AM",
+    "status": "Completed",
+    "mechanic": "Laura",
+    "createdOn": "2025-06-29",
+    "notes": "Follow-up service"
+  }
+]

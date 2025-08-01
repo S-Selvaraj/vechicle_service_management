@@ -1,0 +1,182 @@
+[
+  {
+    "mechanicId": "M001",
+    "name": "Mike Johnson",
+    "specialization": "Engine",
+    "experience": 2,
+    "contactNumber": "555-2000",
+    "email": "mikejohnson@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.0,
+    "assignedVehicles": [
+      "V001"
+    ]
+  },
+  {
+    "mechanicId": "M002",
+    "name": "Laura White",
+    "specialization": "Brakes",
+    "experience": 3,
+    "contactNumber": "555-2010",
+    "email": "laurawhite@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.1,
+    "assignedVehicles": [
+      "V002"
+    ]
+  },
+  {
+    "mechanicId": "M003",
+    "name": "James Allen",
+    "specialization": "Electrical",
+    "experience": 4,
+    "contactNumber": "555-2020",
+    "email": "jamesallen@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.2,
+    "assignedVehicles": [
+      "V003"
+    ]
+  },
+  {
+    "mechanicId": "M004",
+    "name": "Amy Smith",
+    "specialization": "Tires",
+    "experience": 5,
+    "contactNumber": "555-2030",
+    "email": "amysmith@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.3,
+    "assignedVehicles": [
+      "V004"
+    ]
+  },
+  {
+    "mechanicId": "M005",
+    "name": "Raj Patel",
+    "specialization": "Engine",
+    "experience": 6,
+    "contactNumber": "555-2040",
+    "email": "rajpatel@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.4,
+    "assignedVehicles": [
+      "V005"
+    ]
+  },
+  {
+    "mechanicId": "M006",
+    "name": "Nina Chen",
+    "specialization": "AC Systems",
+    "experience": 7,
+    "contactNumber": "555-2050",
+    "email": "ninachen@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.5,
+    "assignedVehicles": [
+      "V006"
+    ]
+  },
+  {
+    "mechanicId": "M007",
+    "name": "Tom Hardy",
+    "specialization": "Transmission",
+    "experience": 8,
+    "contactNumber": "555-2060",
+    "email": "tomhardy@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.6,
+    "assignedVehicles": [
+      "V007"
+    ]
+  },
+  {
+    "mechanicId": "M008",
+    "name": "Zoe Quinn",
+    "specialization": "Suspension",
+    "experience": 9,
+    "contactNumber": "555-2070",
+    "email": "zoequinn@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.7,
+    "assignedVehicles": [
+      "V008"
+    ]
+  },
+  {
+    "mechanicId": "M009",
+    "name": "Ivan Lopez",
+    "specialization": "Cooling",
+    "experience": 10,
+    "contactNumber": "555-2080",
+    "email": "ivanlopez@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.8,
+    "assignedVehicles": [
+      "V009"
+    ]
+  },
+  {
+    "mechanicId": "M0010",
+    "name": "Sara Kim",
+    "specialization": "General Maintenance",
+    "experience": 11,
+    "contactNumber": "555-2090",
+    "email": "sarakim@example.com",
+    "workingHours": "9am-6pm",
+    "daysAvailable": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "ratings": 4.9,
+    "assignedVehicles": [
+      "V0010"
+    ]
+  }
+]

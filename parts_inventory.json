@@ -1,0 +1,162 @@
+[
+  {
+    "partId": "P001",
+    "name": "Oil Filter",
+    "category": "Engine",
+    "quantity": 10,
+    "unitPrice": 5.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-1",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 1"
+  },
+  {
+    "partId": "P002",
+    "name": "Brake Pad",
+    "category": "Brakes",
+    "quantity": 11,
+    "unitPrice": 7.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-2",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 2"
+  },
+  {
+    "partId": "P003",
+    "name": "Battery",
+    "category": "Electrical",
+    "quantity": 12,
+    "unitPrice": 9.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-3",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 3"
+  },
+  {
+    "partId": "P004",
+    "name": "Tire",
+    "category": "Tires",
+    "quantity": 13,
+    "unitPrice": 11.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-4",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 4"
+  },
+  {
+    "partId": "P005",
+    "name": "Spark Plug",
+    "category": "Engine",
+    "quantity": 14,
+    "unitPrice": 13.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-5",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 5"
+  },
+  {
+    "partId": "P006",
+    "name": "AC Compressor",
+    "category": "AC Systems",
+    "quantity": 15,
+    "unitPrice": 15.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-6",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 6"
+  },
+  {
+    "partId": "P007",
+    "name": "Transmission Fluid",
+    "category": "Transmission",
+    "quantity": 16,
+    "unitPrice": 17.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-7",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 7"
+  },
+  {
+    "partId": "P008",
+    "name": "Coolant",
+    "category": "Cooling",
+    "quantity": 17,
+    "unitPrice": 19.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-8",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 8"
+  },
+  {
+    "partId": "P009",
+    "name": "Air Filter",
+    "category": "Engine",
+    "quantity": 18,
+    "unitPrice": 21.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-9",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 9"
+  },
+  {
+    "partId": "P0010",
+    "name": "Wiper Blade",
+    "category": "Exterior",
+    "quantity": 19,
+    "unitPrice": 23.0,
+    "supplier": "AutoParts Supplier Inc.",
+    "lastRestocked": "2025-07-10",
+    "compatibleModels": [
+      "Camry",
+      "Civic",
+      "Focus"
+    ],
+    "warranty": "6 months",
+    "location": "Aisle 10"
+  }
+]

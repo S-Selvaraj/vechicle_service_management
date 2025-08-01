@@ -1,0 +1,122 @@
+[
+  {
+    "vehicleId": "V001",
+    "ownerName": "John Doe",
+    "licensePlate": "ABC-1234",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2015,
+    "color": "Blue",
+    "vin": "VIN00001",
+    "mileage": 30000,
+    "ownerContact": "555-1000"
+  },
+  {
+    "vehicleId": "V002",
+    "ownerName": "Jane Smith",
+    "licensePlate": "XYZ-9876",
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2016,
+    "color": "Red",
+    "vin": "VIN00002",
+    "mileage": 31000,
+    "ownerContact": "555-1001"
+  },
+  {
+    "vehicleId": "V003",
+    "ownerName": "Robert Miles",
+    "licensePlate": "JKL-4321",
+    "make": "Ford",
+    "model": "Focus",
+    "year": 2017,
+    "color": "White",
+    "vin": "VIN00003",
+    "mileage": 32000,
+    "ownerContact": "555-1002"
+  },
+  {
+    "vehicleId": "V004",
+    "ownerName": "Lisa Wong",
+    "licensePlate": "MNO-5678",
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2018,
+    "color": "Gray",
+    "vin": "VIN00004",
+    "mileage": 33000,
+    "ownerContact": "555-1003"
+  },
+  {
+    "vehicleId": "V005",
+    "ownerName": "Tim Cook",
+    "licensePlate": "PQR-8765",
+    "make": "Tesla",
+    "model": "Model 3",
+    "year": 2019,
+    "color": "Black",
+    "vin": "VIN00005",
+    "mileage": 34000,
+    "ownerContact": "555-1004"
+  },
+  {
+    "vehicleId": "V006",
+    "ownerName": "Ella Green",
+    "licensePlate": "STU-1111",
+    "make": "BMW",
+    "model": "X5",
+    "year": 2020,
+    "color": "Silver",
+    "vin": "VIN00006",
+    "mileage": 35000,
+    "ownerContact": "555-1005"
+  },
+  {
+    "vehicleId": "V007",
+    "ownerName": "Mark Brown",
+    "licensePlate": "VWX-2222",
+    "make": "Audi",
+    "model": "A4",
+    "year": 2021,
+    "color": "Blue",
+    "vin": "VIN00007",
+    "mileage": 36000,
+    "ownerContact": "555-1006"
+  },
+  {
+    "vehicleId": "V008",
+    "ownerName": "Anna Blue",
+    "licensePlate": "YZA-3333",
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2022,
+    "color": "Red",
+    "vin": "VIN00008",
+    "mileage": 37000,
+    "ownerContact": "555-1007"
+  },
+  {
+    "vehicleId": "V009",
+    "ownerName": "Chris Ray",
+    "licensePlate": "BCD-4444",
+    "make": "Mazda",
+    "model": "CX-5",
+    "year": 2023,
+    "color": "White",
+    "vin": "VIN00009",
+    "mileage": 38000,
+    "ownerContact": "555-1008"
+  },
+  {
+    "vehicleId": "V0010",
+    "ownerName": "Olivia Stone",
+    "licensePlate": "EFG-5555",
+    "make": "Kia",
+    "model": "Sorento",
+    "year": 2024,
+    "color": "Green",
+    "vin": "VIN00010",
+    "mileage": 39000,
+    "ownerContact": "555-1009"
+  }
+]
